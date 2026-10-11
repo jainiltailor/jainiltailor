@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 A Passionate Developer from India.
 ---------------------------------
 
-* 🌍  I'm based in Nottingham, UK
+* 🌍  I'm currently based in Nottingham, UK
 * ✉️  You can contact me at [jk.tailor1734@gmail.com](mailto:jk.tailor1734@gmail.com)
 
 <p align="left">
