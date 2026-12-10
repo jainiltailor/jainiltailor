@@ -1,4 +1,4 @@
-# Hi, I'm Jainil Tailor (JK)
+# Hi, I'm Jainil Tailor
 
 **Backend and cloud engineer working with C#/.NET, SQL Server and Azure.**
 
