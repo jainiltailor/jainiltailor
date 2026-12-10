@@ -12,10 +12,6 @@ I design and build the systems behind business applications: APIs, databases and
 - **Platform and Database Management Engineer, Atlaas Integrated Systems:** backend, platform and SQL Server work.
 - **ERP backend development:** built procurement, inventory and reporting modules in C# and ASP.NET Core, and improved reporting query performance by around 25%.
 
-## Featured project
-
-**[wordcounter](https://github.com/jainiltailor/wordcounter)** (Go): a command-line tool that counts words across many files in parallel, using a worker pool, safe cancellation and automated tests.
-
 ## Skills
 
 | Area | Tools |
