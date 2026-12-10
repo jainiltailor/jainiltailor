@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Jainil Tailor
 ======================================================================================================================================
 
-A Passionate Developer from India.
+A Passionate Developer
 ---------------------------------
 
 * 🌍  I'm currently based in Nottingham, UK
