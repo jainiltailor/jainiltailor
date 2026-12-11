@@ -26,11 +26,6 @@ I design and build the systems behind business applications: APIs, databases and
 
 **Stress-Map – A Realtime Stress Pulse Monitor** (granted). I came up with the idea and led a team of five on a project funded by an SSIP Gujarat grant.
 
-## Projects
-
-- **[wordcounter](https://github.com/jainiltailor/wordcounter)** (Go): counts words across many files in parallel.
-- **[Text to MP3](https://github.com/jainiltailor/Text-to-Mp3-Convert)** (Python): turns spreadsheet text into translated audio.
-
 ---
 
 Interested in backend, platform and cloud engineering roles in the UK. [Get in touch](mailto:jk.tailor1734@gmail.com).
